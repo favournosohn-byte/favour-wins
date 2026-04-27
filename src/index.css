@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pawa-vibrant: #dbf901;
+  --color-pawa-vibrant-dark: #b8cc01;
+  --color-pawa-black: #111111;
+  --color-pawa-black-light: #1a1a1a;
+  --color-pawa-bg: #f4f4f4;
+  --color-pawa-gray: #e5e5e5;
+  --color-pawa-muted: #666666;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-pawa-bg text-pawa-black font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .pawa-shadow {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+}
